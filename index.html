@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0e1a">
+  <meta name="description" content="The portfolio of Jannel Pondoyo, a Business Analytics student and aspiring front-end developer.">
+  <title>Jannel Pondoyo | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem("jannel-theme");
+        const preferred = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        document.documentElement.dataset.theme = saved || preferred;
+      } catch {
+        document.documentElement.dataset.theme = "dark";
+      }
+    })();
+  </script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+  <div class="page-loader" id="page-loader" role="status" aria-live="polite" aria-label="Loading portfolio">
+    <span class="loader-mark" aria-hidden="true"><svg class="brand-icon" viewBox="0 0 40 40" focusable="false"><path class="logo-wave" d="M4 23c4.5 0 4.5-7 9-7s4.5 7 9 7 4.5-6 14-6"/><path class="logo-foam" d="M4 29c4.5 0 4.5-3.5 9-3.5s4.5 3.5 9 3.5 4.5-3.5 14-3.5"/><path class="logo-crest" d="M22 14c2-3 6.5-4 9-1.6 1.3 1.4 1 3.2-.5 4.1"/></svg></span>
+    <span class="loader-line"></span>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Jannel Pondoyo home"><svg class="brand-icon" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path class="logo-wave" d="M4 23c4.5 0 4.5-7 9-7s4.5 7 9 7 4.5-6 14-6"/><path class="logo-foam" d="M4 29c4.5 0 4.5-3.5 9-3.5s4.5 3.5 9 3.5 4.5-3.5 14-3.5"/><path class="logo-crest" d="M22 14c2-3 6.5-4 9-1.6 1.3 1.4 1 3.2-.5 4.1"/></svg></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#languages">Tech</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#lessons">Lessons</a>
+        <a class="nav-link" href="#education">Journey</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch theme">
+          <svg class="theme-icon theme-icon-light" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+          <svg class="theme-icon theme-icon-dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.6A8.5 8.5 0 0 1 8.4 3.8 8.5 8.5 0 1 0 20.2 15.6Z"></path></svg>
+        </button>
+        <a class="book-nav-link" href="#contact" data-inquiry-mode="booking">Book a Lesson <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+      <div class="hero-content container">
+        <p class="eyebrow hero-eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & COLLABORATION</p>
+        <h1 id="hero-title">Hi, I’m <span class="text-gradient">Jannel</span><br> Pondoyo<span class="accent">.</span></h1>
+        <p class="hero-role">My current focus: <span class="typing-text" aria-label="Aspiring Front-End Developer">Aspiring Front-End Developer</span><span class="typing-cursor" aria-hidden="true">|</span></p>
+        <p class="hero-description">BSIT student, curious creator, and future front-end developer building thoughtful experiences at the intersection of design and data.</p>
+        <p class="hero-side-service">Also offering surfing &amp; skimboarding lessons and local tours. <a href="#contact" data-inquiry-mode="booking">Book a Lesson <span aria-hidden="true">↗</span></a></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#skills">Explore Skills <span aria-hidden="true">↓</span></a>
+          <a class="button button-ghost" href="#contact">Contact Me <span aria-hidden="true">→</span></a>
+        </div>
+        <!-- EDIT HERE: Keep these quick stats current as your studies and work grow. -->
+        <div class="hero-stats" aria-label="Portfolio highlights">
+          <div class="hero-stat"><strong>3rd</strong><span>Year</span></div>
+          <div class="hero-stat"><strong>5+</strong><span>Tools</span></div>
+          <div class="hero-stat"><strong>3</strong><span>Ocean services</span></div>
+        </div>
+        <div class="hero-meta">
+          <span><span class="meta-icon" aria-hidden="true">⌖</span> Davao Oriental, Philippines</span>
+          <span><span class="meta-icon" aria-hidden="true">✦</span> Currently pursuing BSIT Major in Business Analytics · 3rd year · Davao Oriental State University</span>
+        </div>
+        <!-- EDIT HERE: Replace assets/profile.png with your preferred portrait. -->
+        <figure class="hero-profile" aria-label="Profile photo">
+          <span class="profile-halo" aria-hidden="true"></span>
+          <div class="profile-frame">
+            <span class="profile-initials" aria-hidden="true">JP<span>.</span></span>
+            <img class="profile-photo" src="assets/profile.png" alt="Portrait of Jannel Pondoyo">
+            <span class="profile-ring" aria-hidden="true"></span>
+          </div>
+          <div class="profile-badges" aria-label="Areas of interest">
+            <span class="profile-badge profile-badge-one"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-2-9-4 10"/></svg>Front-End</span>
+            <span class="profile-badge profile-badge-two"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="12" cy="12" r="3"/><path d="M17 7h.01"/></svg>UI/UX</span>
+            <span class="profile-badge profile-badge-three"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h16M7 15l4-4 3 2 5-6"/><circle cx="19" cy="7" r="1"/></svg>Business Analytics</span>
+          </div>
+          <figcaption class="profile-caption">ADD YOUR PHOTO · assets/profile.png</figcaption>
+        </figure>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About section"><span></span> SCROLL TO EXPLORE</a>
+      <div class="hero-index" aria-hidden="true">01 / 08</div>
+    </section>
+
+    <section class="service-strip" aria-label="Surf and local guide services">
+      <div class="container service-strip-inner">
+        <span class="service-strip-label">OUTSIDE THE SCREEN</span>
+        <a class="service-chip" href="#contact" data-inquiry-mode="booking" data-book-service="skimboarding"><span aria-hidden="true">〰</span> Skimboarding</a>
+        <a class="service-chip" href="#contact" data-inquiry-mode="booking" data-book-service="surfing"><span aria-hidden="true">⌁</span> Surfing</a>
+        <a class="service-chip" href="#contact" data-inquiry-mode="booking" data-book-service="tour"><span aria-hidden="true">⌖</span> Tour Guide</a>
+      </div>
+    </section>
+
+    <section class="section section-space" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <h2 id="about-title">Curious by nature.<br><span class="text-gradient">Creative by choice.</span></h2>
+        </div>
+        <div class="about-layout">
+          <div class="about-copy reveal">
+            <p class="lead-copy">I’m a BSIT student majoring in Business Analytics at Davao Oriental State University. I enjoy building clean, user-friendly websites and designing interfaces in Figma, and I’m learning how to turn data into useful insights.</p>
+            <p>My goal is to grow into a front-end developer who creates modern, accessible, and visually engaging web experiences. I’m always excited to learn, experiment, and bring a thoughtful touch to whatever I make.</p>
+            <a class="text-link" href="#contact">Let’s make something meaningful <span aria-hidden="true">↗</span></a>
+            <!-- EDIT HERE: Replace with the languages you speak. -->
+            <p class="spoken-languages"><strong>Spoken languages:</strong> English, Filipino, Bisaya</p>
+          </div>
+          <aside class="about-facts reveal" aria-label="Quick facts about Jannel">
+            <div class="quick-facts">
+              <article class="quick-fact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2Z"/><path d="M8 7h8m-8 4h6"/></svg><span>Course</span><strong>BSIT Major in Business Analytics</strong></article>
+              <article class="quick-fact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 10h.01M15 10h.01M9 14h.01M15 14h.01M10 21v-4h4v4"/></svg><span>School</span><strong>Davao Oriental State University</strong></article>
+              <article class="quick-fact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Location</span><strong>Davao Oriental</strong></article>
+              <article class="quick-fact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 12h16M4 19h16"/><circle cx="8" cy="5" r="2"/><circle cx="15" cy="12" r="2"/><circle cx="10" cy="19" r="2"/></svg><span>Languages</span><strong>English · Filipino · Bisaya</strong></article>
+            </div>
+          </aside>
+        </div>
+        <div class="beyond-screen reveal">
+          <div class="beyond-heading">
+            <p class="eyebrow">BEYOND THE SCREEN</p>
+            <h3>Balance looks good on me.</h3>
+            <p>When I’m not at my desk, I’m chasing waves, catching air, and teaching others to surf and skim. <a class="text-link" href="#lessons">Explore lessons <span aria-hidden="true">↗</span></a></p>
+          </div>
+          <div class="hobby-cards">
+            <article class="hobby-card">
+              <span class="hobby-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 16c3-3 5-3 8 0s5 3 10 0M3 11c3-3 5-3 8 0s5 3 10 0M6 6h12"/></svg></span>
+              <div><h4>Surfing</h4><p>Saltwater resets &amp; wave-day joy.</p></div>
+            </article>
+            <article class="hobby-card">
+              <span class="hobby-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 17c2-2 4-2 7 0s5 2 8 0l3-2M5 12l7-7 7 7M7 12h10"/></svg></span>
+              <div><h4>Skimboarding</h4><p>Sunshine, speed, and a little splash.</p></div>
+            </article>
+            <article class="hobby-card">
+              <span class="hobby-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+              <div><h4>Local tours</h4><p>Sharing the beaches and spots I love.</p></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-space section-tinted" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">WHAT I’M BUILDING</p>
+          <h2 id="skills-title">Skills &amp; <span class="text-gradient">toolkit.</span></h2>
+          <p class="section-intro">A growing collection of tools I use to turn ideas into useful things.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-group reveal">
+            <div class="skill-group-head"><span class="skill-group-icon" aria-hidden="true">&lt;/&gt;</span><h3>Front-End</h3></div>
+            <div class="skill-item"><div class="skill-label"><span>HTML</span><span>80%</span></div><div class="skill-track"><span class="skill-fill" data-level="80"></span></div></div>
+            <div class="skill-item"><div class="skill-label"><span>CSS</span><span>75%</span></div><div class="skill-track"><span class="skill-fill" data-level="75"></span></div></div>
+            <div class="skill-item"><div class="skill-label"><span>JavaScript</span><span>60%</span></div><div class="skill-track"><span class="skill-fill" data-level="60"></span></div></div>
+          </article>
+          <article class="skill-group reveal">
+            <div class="skill-group-head"><span class="skill-group-icon" aria-hidden="true">✳</span><h3>Design</h3></div>
+            <div class="skill-item"><div class="skill-label"><span>UI/UX Design</span><span>70%</span></div><div class="skill-track"><span class="skill-fill" data-level="70"></span></div></div>
+            <div class="skill-item"><div class="skill-label"><span>Figma</span><span>75%</span></div><div class="skill-track"><span class="skill-fill" data-level="75"></span></div></div>
+          </article>
+          <article class="skill-group reveal">
+            <div class="skill-group-head"><span class="skill-group-icon" aria-hidden="true">⌘</span><h3>Data &amp; Tools</h3></div>
+            <div class="skill-item"><div class="skill-label"><span>MySQL</span><span>55%</span></div><div class="skill-track"><span class="skill-fill" data-level="55"></span></div></div>
+            <p class="skill-footnote">Levels are self-assessed placeholders—edit them as you grow.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-space languages-section" id="languages" aria-labelledby="languages-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">MY EVERYDAY TOOLKIT</p>
+          <h2 id="languages-title">Languages &amp; technologies <span class="text-gradient">I use.</span></h2>
+          <p class="section-intro">The tools I’m learning and using to build, design, and explore data. Swipe or scroll left and right through the cards.</p>
+        </div>
+        <div class="technology-cards" role="region" aria-label="Languages and technology cards. Scroll horizontally to explore." tabindex="0">
+          <!-- EDIT HERE: Add, remove, or update technology cards and their proficiency labels. -->
+          <article class="technology-card" title="HTML: structuring web pages"><span class="technology-category">Programming &amp; Markup</span><span class="technology-icon" aria-hidden="true"><svg class="technology-logo" viewBox="0 0 32 32"><path fill="#e44d26" d="M5 2h22l-2 24-9 4-9-4L5 2z"/><path fill="#f16529" d="M16 4h9l-1.7 20.5-7.3 3.3V4z"/><path fill="#fff" d="M9 8h14l-.3 3H12.5l.3 3H22l-.7 7-5.3 1.5-5.3-1.5-.4-3.5h3l.2 1.4 2.5.7 2.5-.7.3-2.9H10L9 8z"/></svg></span><h4>HTML</h4><p>Structuring web pages</p><span class="proficiency">Beginner</span></article>
+          <article class="technology-card" title="CSS: styling responsive interfaces"><span class="technology-category">Programming &amp; Markup</span><span class="technology-icon" aria-hidden="true"><svg class="technology-logo" viewBox="0 0 32 32"><path fill="#1572b6" d="M5 2h22l-2 24-9 4-9-4L5 2z"/><path fill="#33a9dc" d="M16 4h9l-1.7 20.5-7.3 3.3V4z"/><path fill="#fff" d="M10 8h13l-.3 3H13l.2 2.5h9.2l-.8 7.5-5.6 1.5-5.5-1.5-.3-3.6h3l.2 1.5 2.7.7 2.7-.7.3-2.5h-9L10 8z"/></svg></span><h4>CSS</h4><p>Styling responsive interfaces</p><span class="proficiency">Beginner</span></article>
+          <article class="technology-card" title="JavaScript: adding interaction to websites"><span class="technology-category">Programming &amp; Markup</span><span class="technology-icon" aria-hidden="true"><svg class="technology-logo" viewBox="0 0 32 32"><rect x="3" y="3" width="26" height="26" rx="2" fill="#f7df1e"/><text x="16" y="22" fill="#222" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">JS</text></svg></span><h4>JavaScript</h4><p>Adding website interactions</p><span class="proficiency">Beginner</span></article>
+          <article class="technology-card" title="PHP: building dynamic web pages"><span class="technology-category">Programming &amp; Markup</span><span class="technology-icon" aria-hidden="true"><svg class="technology-logo" viewBox="0 0 40 24"><ellipse cx="20" cy="12" rx="19" ry="10" fill="#777bb3"/><text x="20" y="16" fill="#fff" font-family="Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle">php</text></svg></span><h4>PHP</h4><p>Building dynamic web pages</p><span class="proficiency">Beginner</span></article>
+          <article class="technology-card" title="SQL: querying and managing data"><span class="technology-category">Database &amp; Query</span><span class="technology-icon" aria-hidden="true"><svg class="technology-logo" viewBox="0 0 32 32"><ellipse cx="16" cy="7" rx="10" ry="4" fill="#00758f"/><path d="M6 7v17c0 2.2 4.5 4 10 4s10-1.8 10-4V7" fill="#00758f"/><path d="M6 12c0 2.2 4.5 4 10 4s10-1.8 10-4M6 19c0 2.2 4.5 4 10 4s10-1.8 10-4" fill="none" stroke="#fff" stroke-width="1.5"/><path d="M16 3v25" stroke="#00a4c7" stroke-width="1.5"/></svg></span><h4>SQL (MySQL)</h4><p>Querying and managing data</p><span class="proficiency">Beginner</span></article>
+          <article class="technology-card" title="Figma: designing and prototyping interfaces"><span class="technology-category">Design Tools</span><span class="technology-icon" aria-hidden="true"><svg class="technology-logo" viewBox="0 0 32 32"><path fill="#f24e1e" d="M9 2h7v9H9a4.5 4.5 0 1 1 0-9z"/><path fill="#ff7262" d="M16 2h7a4.5 4.5 0 1 1 0 9h-7V2z"/><path fill="#a259ff" d="M9 11h7v9H9a4.5 4.5 0 1 1 0-9z"/><circle cx="20.5" cy="15.5" r="4.5" fill="#1abcfe"/><path fill="#0acf83" d="M9 20h7v5.5a4.5 4.5 0 1 1-7-3.7V20z"/></svg></span><h4>Figma</h4><p>UI/UX design &amp; prototyping</p><span class="proficiency">Beginner</span></article>
+          <article class="technology-card technology-learning" title="Currently learning: Python for Data Analytics"><span class="technology-category">Currently Learning</span><span class="technology-icon" aria-hidden="true"><svg class="technology-logo" viewBox="0 0 32 32"><path fill="#3776ab" d="M15 3c-6 0-5.6 2.6-5.6 2.6v3.8h5.7v1.2H7.2S3 10.1 3 16s3.7 5.7 3.7 5.7h2.2v-3.1s-.1-3.7 3.6-3.7h6s3.4.1 3.4-3.4V6.6S22.4 3 15 3zm-3.1 2.1a1.1 1.1 0 1 1 0 2.2 1.1 1.1 0 0 1 0-2.2z"/><path fill="#ffd43b" d="M17 29c6 0 5.6-2.6 5.6-2.6v-3.8h-5.7v-1.2h7.9s4.2.5 4.2-5.4-3.7-5.7-3.7-5.7h-2.2v3.1s.1 3.7-3.6 3.7h-6s-3.4-.1-3.4 3.4v4.9S9.6 29 17 29zm3.1-2.1a1.1 1.1 0 1 1 0-2.2 1.1 1.1 0 0 1 0 2.2z"/></svg></span><h4>Python for Data Analytics</h4><p>Currently exploring</p><span class="proficiency">Learning</span></article>
+          <article class="technology-card technology-learning" title="Currently learning: Git and GitHub"><span class="technology-category">Currently Learning</span><span class="technology-icon" aria-hidden="true"><svg class="technology-logo" viewBox="0 0 32 32"><path fill="#f05032" d="M15 2.5a1.4 1.4 0 0 1 2 0l12.5 12.1a1.4 1.4 0 0 1 0 2L17 28.7a1.4 1.4 0 0 1-2 0L2.5 17a1.4 1.4 0 0 1 0-2L15 2.5z"/><path d="M11 11v10m0-5h8m0-5v10" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="11" cy="10" r="2" fill="#fff"/><circle cx="11" cy="22" r="2" fill="#fff"/><circle cx="20" cy="10" r="2" fill="#fff"/><circle cx="20" cy="22" r="2" fill="#fff"/></svg></span><h4>Git / GitHub</h4><p>Currently exploring</p><span class="proficiency">Learning</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-space section-tinted projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2 id="projects-title">Projects &amp; <span class="text-gradient">prototypes.</span></h2>
+          <p class="section-intro">A look at my design and development work, including this portfolio.</p>
+        </div>
+        <div class="project-filters" role="group" aria-label="Filter projects">
+          <button class="project-filter is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="project-filter" type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button class="project-filter" type="button" data-filter="design" aria-pressed="false">Design</button>
+          <button class="project-filter" type="button" data-filter="data" aria-pressed="false">Data</button>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal" data-category="design">
+            <div class="project-preview-frame">
+              <iframe src="https://www.figma.com/embed?embed_host=share&amp;url=https%3A%2F%2Fwww.figma.com%2Fproto%2FA5gnMTPhQloED8lBJIhTrx%2FUntitled%3Fnode-id%3D7-611%26starting-point-node-id%3D7%253A611" title="Wave Culture prototype starting screen" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <div class="project-card-heading">
+              <span class="project-category">UI/UX · FIGMA</span>
+              <span class="project-status">Prototype</span>
+            </div>
+            <h3>Wave Culture Prototype</h3>
+            <p class="project-description">Explore the opening screen of the Wave Culture concept, designed as an interactive Figma prototype.</p>
+            <ul class="project-tags" aria-label="Project tools">
+              <li>Figma</li>
+              <li>UI/UX</li>
+              <li>Prototype</li>
+            </ul>
+            <a class="button button-primary project-action" href="https://www.figma.com/proto/A5gnMTPhQloED8lBJIhTrx/Untitled?node-id=7-611&amp;starting-point-node-id=7%3A611" target="_blank" rel="noopener noreferrer">Open prototype <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project-card reveal" data-category="web">
+            <img class="project-image" src="assets/portfolio-preview.png" alt="Screenshot of Jannel Pondoyo's portfolio homepage" loading="lazy" decoding="async">
+            <div class="project-card-heading">
+              <span class="project-category">WEB DEVELOPMENT</span>
+              <span class="project-status">This website</span>
+            </div>
+            <h3>Jannel Pondoyo Portfolio</h3>
+            <p class="project-description">A responsive personal website built with HTML, CSS, and vanilla JavaScript.</p>
+            <ul class="project-tags" aria-label="Project technologies">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+            <a class="button button-primary project-action" href="https://github.com/jannelpondoyo09-sys/Jannel-Pondoyo_My-Portfolio" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project-card reveal" data-category="data">
+            <img class="project-image" src="assets/faculty-evaluation-preview.png" alt="Faculty Evaluation System sign-in page with a campus photo" loading="lazy" decoding="async">
+            <div class="project-card-heading">
+              <span class="project-category">WEB APPLICATION</span>
+              <span class="project-status">System</span>
+            </div>
+            <h3>Faculty Evaluation System</h3>
+            <p class="project-description">A faculty evaluation portal for submitting and reviewing teaching feedback. The preview uses the sign-in screen and contains no evaluation results.</p>
+            <ul class="project-tags" aria-label="Project technologies">
+              <li>Faculty</li>
+              <li>Evaluation</li>
+              <li>Portal</li>
+            </ul>
+            <a class="button button-primary project-action" href="https://github.com/jannelpondoyo09-sys/Faculty-Evaluation-System" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="project-card reveal" data-category="web">
+            <img class="project-image" src="assets/amihan-view.jpg" alt="Real beach view representing WaveConnect's beach activities" loading="lazy" decoding="async">
+            <div class="project-card-heading">
+              <span class="project-category">WEB APPLICATION</span>
+              <span class="project-status">System</span>
+            </div>
+            <h3>WaveConnect</h3>
+            <p class="project-description">A web-based beach activity reservation, equipment rental, and resource management system.</p>
+            <ul class="project-tags" aria-label="Project features">
+              <li>Reservations</li>
+              <li>Equipment rental</li>
+              <li>Resource management</li>
+            </ul>
+            <a class="button button-primary project-action" href="https://github.com/jannelpondoyo09-sys/WaveConnect-A-Web-Based-Beach-Activity-Reservation-Equipment-Rental-and-Resource-Management-System-" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-space lessons-section" id="lessons" aria-labelledby="lessons-title">
+      <div class="container">
+        <div class="ocean-divider" aria-hidden="true"></div>
+        <div class="section-heading reveal">
+          <p class="eyebrow">SIDE SERVICES · OUT IN THE OCEAN</p>
+          <h2 id="lessons-title">Learn to Surf &amp; Skim <span class="text-gradient">with Me.</span></h2>
+          <p class="section-intro">A little time in the water, a lot of good memories. Beginner-friendly lessons and local beach experiences around Mati.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 16c3-3 5-3 8 0s5 3 10 0M3 11c3-3 5-3 8 0s5 3 10 0M6 6h12"/></svg></div><p class="service-kicker">01 · ON THE SHORE</p><span class="service-beginner">Beginner friendly</span><h3>Skimboarding Lessons</h3>
+            <p>Beginner-friendly basics: balance, running start, board drop, and basic wave riding.</p>
+            <!-- EDIT HERE: Set the real lesson duration before publishing. -->
+            <div class="service-meta"><span>Duration</span><strong>1–2 hours</strong></div>
+            <button class="button button-ghost lesson-book" type="button" data-service="skimboarding">Book Now <span aria-hidden="true">↓</span></button>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 16c3-3 5-3 8 0s5 3 10 0M3 11c3-3 5-3 8 0s5 3 10 0M7 6c2-2 4-2 6 0"/></svg></div><p class="service-kicker">02 · CATCH A WAVE</p><span class="service-beginner">Beginner friendly</span><h3>Surfing Lessons</h3>
+            <p>Ocean safety, paddling, pop-up technique, and catching beginner-friendly whitewater waves.</p>
+            <!-- EDIT HERE: Set the real lesson duration before publishing. -->
+            <div class="service-meta"><span>Duration</span><strong>2 hours</strong></div>
+            <button class="button button-ghost lesson-book" type="button" data-service="surfing">Book Now <span aria-hidden="true">↓</span></button>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></div><p class="service-kicker">03 · EXPLORE MATI</p><span class="service-beginner">Beginner friendly</span><h3>Local Tour Guide</h3>
+            <p>Guided visits to local beaches and spots, with photo stops and local tips along the way.</p>
+            <!-- EDIT HERE: Set the real tour duration before publishing. -->
+            <div class="service-meta"><span>Duration</span><strong>Half-day / full-day</strong></div>
+            <button class="button button-ghost lesson-book" type="button" data-service="tour">Book Now <span aria-hidden="true">↓</span></button>
+          </article>
+        </div>
+        <div class="lesson-details reveal">
+          <div class="lesson-detail"><span class="detail-icon" aria-hidden="true">⌖</span><div><h3>Where we meet</h3><p>Amihan, Dahican Beach, Mati, Davao Oriental · exact meeting spot confirmed after booking</p></div></div>
+          <div class="lesson-detail"><span class="detail-icon" aria-hidden="true">◷</span><div><h3>When to book</h3><!-- EDIT HERE: Update your available days and preferred time slots. --><p>Friday–Sunday · preferred morning times from 6:00 AM–10:00 AM; final timing depends on tide, weather, and confirmation</p></div></div>
+          <div class="lesson-detail"><span class="detail-icon" aria-hidden="true">✦</span><div><h3>Included &amp; bring along</h3><!-- EDIT HERE: Update the lesson inclusions to match what you provide. --><p>Basic safety briefing, board rental, and photos. Bring sunscreen, swimwear, a towel, and water.</p></div></div>
+          <p class="safety-note"><span aria-hidden="true">!</span><span class="safety-copy">Safety first: lessons depend on weather and sea conditions and may be rescheduled if conditions are unsafe.</span></p>
+        </div>
+        <div class="lesson-gallery-heading reveal"><div><p class="eyebrow">LITTLE MOMENTS IN THE WATER</p><h3>Out there, under the open sky.</h3></div><p>A few favorite scenes from Amihan, Dahican Beach.</p></div>
+        <!-- EDIT HERE: Replace these personal Amihan photos with other images in assets/ when needed. -->
+        <div class="lesson-gallery">
+          <figure class="gallery-card reveal"><button class="gallery-trigger" type="button" aria-label="View larger image: Skimboarding at Amihan"><img src="assets/skimboarding-amihan.jpg" data-fallback="assets/lesson-gallery-2.svg" alt="A skimboarder riding through a splash of ocean water at Amihan" loading="lazy" decoding="async"><span class="gallery-overlay" aria-hidden="true">View photo ↗</span></button><figcaption>Skimboarding · Amihan</figcaption></figure>
+          <figure class="gallery-card reveal"><button class="gallery-trigger" type="button" aria-label="View larger image: Surfing at Amihan"><img src="assets/surfing-amihan.jpg" data-fallback="assets/lesson-gallery-1.svg" alt="A surfer riding a wave at Amihan" loading="lazy" decoding="async"><span class="gallery-overlay" aria-hidden="true">View photo ↗</span></button><figcaption>Surfing · Amihan</figcaption></figure>
+          <figure class="gallery-card reveal"><button class="gallery-trigger" type="button" aria-label="View larger image: Guided tour at Amihan"><img src="assets/amihan-tour.jpg" data-fallback="assets/lesson-gallery-3.svg" alt="Visitors exploring Amihan's clear water on boards during a guided tour" loading="lazy" decoding="async"><span class="gallery-overlay" aria-hidden="true">View photo ↗</span></button><figcaption>Guided tour · Amihan</figcaption></figure>
+          <figure class="gallery-card reveal"><button class="gallery-trigger" type="button" aria-label="View larger image: Amihan beach view"><img src="assets/amihan-view.jpg" data-fallback="assets/lesson-gallery-4.svg" alt="Feel Mati sign overlooking the sandy shore and ocean at Amihan" loading="lazy" decoding="async"><span class="gallery-overlay" aria-hidden="true">View photo ↗</span></button><figcaption>Beach view · Amihan</figcaption></figure>
+        </div>
+        <dialog class="gallery-lightbox" id="gallery-lightbox" aria-label="Gallery image preview">
+          <button class="lightbox-close" type="button" aria-label="Close image preview">×</button>
+          <img class="lightbox-image" src="" alt="">
+          <p class="lightbox-caption"></p>
+        </dialog>
+      </div>
+    </section>
+
+    <section class="section section-space section-tinted" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">THE JOURNEY SO FAR</p>
+          <h2 id="education-title">Learning, one step <span class="text-gradient">at a time.</span></h2>
+          <p class="section-intro">A snapshot of my education so far as I keep working toward future milestones.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-date">2010–2017</div>
+            <div class="timeline-card"><span class="timeline-type">ELEMENTARY SCHOOL</span><h3>Don-Luis Rabat Memorial Elementary School</h3></div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-date">2017–2021</div>
+            <div class="timeline-card"><span class="timeline-type">JUNIOR HIGH SCHOOL</span><h3>Doña Rosa G. Rabat Memorial National Highschool</h3></div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-date">2022–2023</div>
+            <div class="timeline-card"><span class="timeline-type">SENIOR HIGH SCHOOL · HUMSS</span><h3>City of Mati National Highschool</h3></div>
+          </article>
+          <article class="timeline-item reveal">
+            <span class="timeline-marker" aria-hidden="true"></span>
+            <div class="timeline-date">CURRENT · 3RD YEAR</div>
+            <div class="timeline-card"><span class="timeline-type">COLLEGE / UNIVERSITY</span><h3>Davao Oriental State University</h3><p>BSIT Major in Business Analytics</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-space contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">LET’S CONNECT</p>
+          <h2 id="contact-title">Have a good one<br><span class="text-gradient">in mind?</span></h2>
+          <p class="section-intro">Whether it’s an idea, a question, or just a hello—I’d love to hear from you.</p>
+        </div>
+        <div class="contact-layout">
+          <div class="contact-details reveal">
+            <div class="contact-prompt contact-message-rotator" role="group" aria-label="Contact options. Focus or hover to pause the rotating messages." tabindex="0">
+              <div class="contact-message-track">
+                <p class="contact-message">Have an idea for a website or system? I’m happy to listen, discuss what you have in mind, and explore ways to bring it to life. It’s okay if your idea is still taking shape—feel free to reach out.</p>
+                <p class="contact-message">Interested in a surfing or skimboarding lesson? Send me a message and we can talk about a beginner-friendly session or local tour. Lessons depend on sea and weather conditions.</p>
+                <p class="contact-message" aria-hidden="true">Have an idea for a website or system? I’m happy to listen, discuss what you have in mind, and explore ways to bring it to life. It’s okay if your idea is still taking shape—feel free to reach out.</p>
+              </div>
+            </div>
+            <a class="contact-email" href="mailto:jannelpondoyo09@gmail.com">jannelpondoyo09@gmail.com <span aria-hidden="true">↗</span></a>
+            <div class="social-links social-icon-row" aria-label="Social media links">
+              <a href="https://github.com/jannelpondoyo09-sys" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 17v-2.2a2 2 0 0 1 .6-1.4l.6-.6a3.5 3.5 0 1 1 5.6 0l.6.6a2 2 0 0 1 .6 1.4V17M9 8.5l-1-.5m7 0 1-.5"/></svg></a>
+              <a href="https://www.instagram.com/jannelpondoyo/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+              <a href="https://www.facebook.com/NotJuiceworld" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h3l.5-4H14V7c0-1.2.4-2 2-2h1.7V1.4C17 1.2 16 1 14.5 1 11.4 1 9.5 2.8 9.5 6v3H6v4h3.5v8"/></svg></a>
+            </div>
+            <div class="contact-quick-links">
+              <a class="button button-ghost" href="https://www.facebook.com/NotJuiceworld" target="_blank" rel="noopener noreferrer">Message me on Messenger <span aria-hidden="true">↗</span></a>
+              <a class="button button-ghost" href="https://www.instagram.com/jannelpondoyo/" target="_blank" rel="noopener noreferrer">DM me on Instagram <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="contact-availability">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <div><span>LESSON AVAILABILITY</span><strong>Friday–Sunday</strong><p>Amihan, Dahican Beach · subject to sea and weather conditions</p></div>
+            </div>
+            <p class="response-note"><strong>Response time:</strong> I’ll get back to you as soon as I can. A booking is confirmed only after I reply.</p>
+            <div class="skill-level-note"><span>LESSON LEVELS</span><strong>Beginner · Intermediate</strong></div>
+          </div>
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <fieldset class="inquiry-switch" role="radiogroup" aria-labelledby="inquiry-question">
+              <legend id="inquiry-question">What would you like to do?</legend>
+              <label class="inquiry-choice"><input type="radio" name="inquiryMode" value="message" checked><span class="inquiry-choice-label"><span class="choice-check" aria-hidden="true">✓</span> Send a message</span></label>
+              <label class="inquiry-choice"><input type="radio" name="inquiryMode" value="booking"><span class="inquiry-choice-label"><span class="choice-check" aria-hidden="true">✓</span> Book a lesson / tour</span></label>
+            </fieldset>
+            <div class="form-row form-row-names">
+              <div class="form-field"><label for="first-name">First name</label><input id="first-name" name="firstName" type="text" autocomplete="given-name" required aria-describedby="first-name-error"><small class="field-error" id="first-name-error" aria-live="polite"></small></div>
+              <div class="form-field"><label for="middle-name">Middle name <span class="optional-label">(optional)</span></label><input id="middle-name" name="middleName" type="text" autocomplete="additional-name" aria-describedby="middle-name-error"><small class="field-error" id="middle-name-error" aria-live="polite"></small></div>
+              <div class="form-field"><label for="last-name">Last name</label><input id="last-name" name="lastName" type="text" autocomplete="family-name" required aria-describedby="last-name-error"><small class="field-error" id="last-name-error" aria-live="polite"></small></div>
+            </div>
+            <div class="form-field"><label for="name-suffix">Suffix <span class="optional-label">(optional)</span></label><select id="name-suffix" name="suffix" autocomplete="honorific-suffix"><option value="">None</option><option>Jr.</option><option>Sr.</option><option>II</option><option>III</option></select></div>
+            <div class="form-row">
+              <div class="form-field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="jane@example.com" required aria-describedby="email-error"><small class="field-error" id="email-error" aria-live="polite"></small></div>
+              <div class="form-field"><label for="phone">Phone number <span class="optional-label">(optional)</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+63 912 345 6789" aria-describedby="phone-error"><small class="field-error" id="phone-error" aria-live="polite"></small></div>
+            </div>
+            <fieldset class="mode-fields" id="message-fields" aria-label="Message details">
+              <div class="form-field"><label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="What’s on your mind?" required minlength="3" aria-describedby="subject-error"><small class="field-error" id="subject-error" aria-live="polite"></small></div>
+              <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Write your message here..." required minlength="10" aria-describedby="message-error"></textarea><small class="field-error" id="message-error" aria-live="polite"></small></div>
+            </fieldset>
+            <fieldset class="mode-fields" id="booking-fields" aria-label="Appointment details" disabled hidden>
+              <div class="form-row">
+                <div class="form-field"><label for="booking-service">Service</label><select id="booking-service" name="service" required aria-describedby="booking-service-error"><option value="">Choose a service</option><option value="skimboarding">Skimboarding Lesson</option><option value="surfing">Surfing Lesson</option><option value="tour">Local Tour Guide</option></select><small class="field-error" id="booking-service-error" aria-live="polite"></small></div>
+                <div class="form-field"><label for="booking-date">Preferred date</label><input id="booking-date" name="date" type="date" required aria-describedby="booking-date-error"><small class="field-error" id="booking-date-error" aria-live="polite"></small></div>
+              </div>
+              <div class="form-row">
+                <div class="form-field"><label for="booking-time">Preferred time</label><!-- EDIT HERE: Update these time slots to match your schedule. --><select id="booking-time" name="time" required aria-describedby="booking-time-error"><option value="">Choose a time</option><option>6:00 AM</option><option>7:00 AM</option><option>8:00 AM</option><option>9:00 AM</option><option>10:00 AM</option></select><small class="field-error" id="booking-time-error" aria-live="polite"></small></div>
+                <div class="form-field"><label for="booking-people">Number of people</label><input id="booking-people" name="people" type="number" min="1" step="1" value="1" required aria-describedby="booking-people-error"><small class="field-error" id="booking-people-error" aria-live="polite"></small></div>
+              </div>
+              <div class="form-field" id="booking-level-field"><label for="booking-level">Experience level</label><select id="booking-level" name="level" required aria-describedby="booking-level-error"><option value="">Choose your level</option><option>Beginner</option><option>Intermediate</option></select><small class="field-error" id="booking-level-error" aria-live="polite"></small></div>
+              <div class="form-field"><label for="booking-message">Special requests <span class="optional-label">(optional)</span></label><textarea id="booking-message" name="bookingMessage" rows="3" placeholder="Anything else I should know?"></textarea></div>
+            </fieldset>
+            <button class="button button-primary form-submit" id="form-submit" type="submit">Submit Email <span aria-hidden="true">↗</span></button>
+            <p class="form-note" id="form-note">This form opens your email app. Your message isn't sent or stored on this website.</p>
+            <p class="form-note" id="form-status" role="status" aria-live="polite"></p>
+            <div class="booking-summary" id="form-summary" role="status" aria-live="polite" hidden></div>
+            <!-- EDIT HERE: Replace the mailto preparation in js/script.js with your configured Formspree or EmailJS integration if desired. -->
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="floating-book" id="floating-book" aria-label="Quick lesson booking" hidden>
+    <a class="floating-book-link" href="#contact" data-inquiry-mode="booking">Book a Lesson <span aria-hidden="true">↗</span></a>
+    <button class="floating-book-toggle" type="button" aria-label="Minimize booking button" title="Minimize booking button" aria-expanded="true">−</button>
+  </div>
+  <a class="floating-top" href="#home" aria-label="Back to top">↑</a>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-block">
+        <a class="brand" href="#home" aria-label="Jannel Pondoyo home"><svg class="brand-icon" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path class="logo-wave" d="M4 23c4.5 0 4.5-7 9-7s4.5 7 9 7 4.5-6 14-6"/><path class="logo-foam" d="M4 29c4.5 0 4.5-3.5 9-3.5s4.5 3.5 9 3.5 4.5-3.5 14-3.5"/><path class="logo-crest" d="M22 14c2-3 6.5-4 9-1.6 1.3 1.4 1 3.2-.5 4.1"/></svg></a>
+        <p class="footer-tagline">Building thoughtful digital experiences, one idea at a time.</p>
+        <div class="footer-socials" aria-label="Social profiles">
+          <a href="https://github.com/jannelpondoyo09-sys" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.instagram.com/jannelpondoyo/" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+          <a href="https://www.facebook.com/NotJuiceworld" target="_blank" rel="noopener noreferrer">Facebook <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <p class="footer-label">EXPLORE</p>
+        <a href="#about">About</a>
+        <a href="#lessons">Lessons &amp; Tours</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-cta-card">
+        <p class="footer-label">LET’S GET OUTSIDE</p>
+        <p>Want to catch a wave? Let’s plan a lesson or local tour.</p>
+        <a class="footer-cta-link" href="#contact" data-inquiry-mode="booking">Book surf &amp; skim lessons <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="current-year"></span> Jannel Pondoyo · Built with HTML, CSS &amp; JavaScript</span>
+        <a class="back-to-top" href="#home"><span aria-hidden="true">↑</span> Back to top</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

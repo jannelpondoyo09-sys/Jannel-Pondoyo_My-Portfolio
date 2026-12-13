@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="140" y1="0" x2="1050" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#11253D"/>
+      <stop offset="1" stop-color="#07111F"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="240" y1="270" x2="880" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10C8E8"/>
+      <stop offset="1" stop-color="#1763C6"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="730" y1="120" x2="900" y2="290" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFDA9A"/>
+      <stop offset="1" stop-color="#FF8A76"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="640" fill="url(#sky)"/>
+  <circle cx="850" cy="204" r="79" fill="url(#sun)" opacity=".96"/>
+  <path d="M0 370C135 338 222 385 355 362C518 333 597 275 761 308C906 337 1035 383 1200 337V640H0V370Z" fill="#143B60"/>
+  <path d="M0 412C154 368 264 429 408 398C559 365 683 330 837 377C975 418 1086 432 1200 390V640H0V412Z" fill="url(#sea)"/>
+  <path d="M0 457C143 429 241 463 379 444C523 424 639 398 765 432C934 478 1047 487 1200 445" stroke="#C4F7FF" stroke-opacity=".7" stroke-width="8" stroke-linecap="round"/>
+  <path d="M0 524C174 490 277 539 435 510C611 477 705 469 865 507C1016 543 1100 549 1200 522" stroke="#D8FBFF" stroke-opacity=".45" stroke-width="6" stroke-linecap="round"/>
+  <path d="M119 120H384" stroke="#B6E9F5" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>
+  <text x="120" y="178" fill="#F0F7FF" font-family="Arial, sans-serif" font-size="29" font-weight="700" letter-spacing="7">WAVE CULTURE</text>
+  <text x="120" y="238" fill="#C5D8E9" font-family="Arial, sans-serif" font-size="22" letter-spacing="3">OCEAN-INSPIRED CONCEPT</text>
+  <rect x="120" y="275" width="194" height="52" rx="26" fill="#00D4FF"/>
+  <text x="217" y="309" text-anchor="middle" fill="#082033" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">EXPLORE THE WAVE</text>
+  <path d="M963 143C1000 125 1036 138 1054 169" stroke="#D5F9FF" stroke-opacity=".65" stroke-width="5" stroke-linecap="round"/>
+  <path d="M1001 111C1063 86 1128 111 1151 163" stroke="#D5F9FF" stroke-opacity=".35" stroke-width="5" stroke-linecap="round"/>
+</svg>
